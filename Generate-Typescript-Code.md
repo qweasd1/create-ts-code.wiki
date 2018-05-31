@@ -7,17 +7,18 @@ Building elements are fluent interface to help create ts code quickly and easily
 
 Let's see some samples (we ignore the 'import' clause for all the samples ):
 
-```typescript
 // create 1 line of code
+```typescript
 file(({
   $line
 })=>{
   $line("console.log('something')")
 })
+```
 
+```typescript
 // output 
 console.log('something')
-
 ```
 
 
