@@ -24,7 +24,8 @@ console.log('something')
 > create a class
 ```typescript
 file(({
-  $class
+  $class,
+  $field
 })=>{
   $class("Person").extends("Entity").implements("SomeInterface1","SomeInterface2").body(()=>{
     $field("name:string = 'tony'")
