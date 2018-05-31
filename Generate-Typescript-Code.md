@@ -21,5 +21,24 @@ file(({
 console.log('something')
 ```
 
+> create a class
+```typescript
+file(({
+  $class
+})=>{
+  $class("Person").extends("Entity").implements("SomeInterface1","SomeInterface2").body(()=>{
+    $field("name:string = 'tony'")
+    $field("age").type("number").equals(0)
+  })
+})
+```
+
+```typescript
+// output 
+class Person extends Entity implements SomeInterface1, SomeInterface2 {
+  name:string = 'tony'
+  age:number = 0
+}
+```
 
  
